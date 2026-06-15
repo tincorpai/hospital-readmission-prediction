@@ -1,0 +1,50 @@
+# -----------------------------
+# .gitignore for Hospital Readmission Prediction Project
+# -----------------------------
+
+# Ignore raw and processed data
+data/raw/*
+data/preprocessed/*
+data/processed/*
+
+# Ignore models and trained weights
+models/*
+*.joblib
+*.pkl
+*.pt
+*.h5
+*.ckpt
+*.sav
+
+# Ignore generated reports and figures
+reports/figs/*
+reports/hyperparam_tuning/*
+reports/predictions/*
+*.png
+*.pdf
+*.svg
+*.json
+
+# Ignore temporary files from notebooks and scripts
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.out
+
+# Ignore environment and dependency files
+.venv/
+env/
+ENV/
+venv/
+*.egg-info/
+*.egg
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Colab and Jupyter backups
+*.bak
+*.swp
